@@ -11,13 +11,13 @@
 <p align="center">PostGIS · Neo4j · BullMQ · MinIO</p>
 
 <p align="center">
-  <a href="https://github.com/zhekapro10046-prog/boardtask-kanban">BoardTask</a>
+  <a href="https://github.com/Agent-Of-Darkness/boardtask-kanban">BoardTask</a>
   ·
-  <a href="https://github.com/zhekapro10046-prog/event-driven-order-platform">Order Platform</a>
+  <a href="https://github.com/Agent-Of-Darkness/event-driven-order-platform">Order Platform</a>
   ·
-  <a href="https://github.com/zhekapro10046-prog/grocery-price-comparator">Grocery Prices</a>
+  <a href="https://github.com/Agent-Of-Darkness/grocery-price-comparator">Grocery Prices</a>
   ·
-  <a href="https://github.com/zhekapro10046-prog/fraud-risk-engine">Fraud Risk Engine</a>
+  <a href="https://github.com/Agent-Of-Darkness/fraud-risk-engine">Fraud Risk Engine</a>
 </p>
 
 <p align="center">
